@@ -1,13 +1,19 @@
-<h1 align="center">Hey, I’m Reed</h1>
+![Reed (@ReedStel). Software for simulation, operations, and data.](assets/header.png)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=95E0C4&center=true&vCenter=true&width=560&lines=Rust+%2F+TypeScript+%2F+Python;Building+interactive+tools+and+simulations" alt="Rust, TypeScript, and Python. Building interactive tools and simulations.">
-</p>
+[LinkedIn](https://linkedin.com/in/ReedStelfox) · [Repositories](https://github.com/ReedStel?tab=repositories)
 
-## Featured project
+## Cairnline
 
-**Cairnline** — A Rust and WebAssembly emergency response simulator with route comparison, a relationship graph, and replayable check-ins for fictional responders.
+In a simulated flood, closing North Viaduct changes the fastest medical response from **MED-07 in 9 minutes** to **MED-11 in 14**. Cairnline records the route estimate and the closures in effect at dispatch. Replaying the action log shows what the operator knew at each point in the exercise.
 
-## GitHub activity
+![Cairnline’s analyst workspace showing the MED-11 dispatch at 09:41 and the two roads closed at the time](assets/cairnline.png)
 
-![Reed's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ReedStel&theme=gotham&hide_border=true&area=true)
+`Rust` · `WebAssembly` · `TypeScript` · `Python` · `SQLite`
+
+## Public projects
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [OpsAtlas](https://github.com/ReedStel/OpsAtlas) | Fleet health console with device topology, alerts, and incident history. | TypeScript · Node.js |
+| [WireAtlas](https://github.com/ReedStel/WireAtlas) | Reads packet captures offline and exports packet summaries as JSON. | C++20 |
+| [RangeAtlas](https://github.com/ReedStel/RangeAtlas) | Correlates evidence from synthetic security exercises into repeatable offline reports. | Python |
